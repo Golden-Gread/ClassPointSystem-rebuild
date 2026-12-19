@@ -1,0 +1,24 @@
+# depslib dependency file v1.0
+1796390041 source:e:\class point system-beta3.0.0 for c++\classpointsystem\main.cpp
+	<tchar.h>
+	<windows.h>
+
+1797690038 source:e:\class point system-beta3.0.0 for c++\classpointsystem\mainprocess.cpp
+	<tchar.h>
+	<windows.h>
+	"./BasicClass.h"
+
+1797650694 e:\class point system-beta3.0.0 for c++\classpointsystem\basicclass.h
+	<vector>
+	<fstream>
+	<string>
+	<chrono>
+	"./FileProcess.h"
+
+1797692322 e:\class point system-beta3.0.0 for c++\classpointsystem\fileprocess.h
+	<vector>
+	<fstream>
+	<string>
+	<chrono>
+	<filesystem>
+
